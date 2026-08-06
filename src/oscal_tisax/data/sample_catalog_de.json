@@ -1,0 +1,63 @@
+{
+  "sheets": {
+    "Informationssicherheit": [
+      {
+        "ISA Nr.": "1.1.1",
+        "Kapitel": "1",
+        "Titel Kapitel": "Informationssicherheits-Politik und -Organisation",
+        "Prüffrage": "In welchem Umfang sind Informationssicherheits-Leitlinien definiert?",
+        "Muss-Anforderungen": "Eine Informationssicherheits-Leitlinie muss von der Geschäftsführung genehmigt und allen Mitarbeitern bekannt gegeben werden.",
+        "Soll-Anforderungen": "Die Leitlinie sollte mindestens einmal jährlich oder bei wesentlichen Änderungen angepasst werden.",
+        "Erhöhter Schutzbedarf": "Spezifische Richtlinien für kritische Assets und operative Bereiche müssen existieren.",
+        "Sehr hoher Schutzbedarf": "Formaler Audit-Nachweis der Einhaltung der Leitlinien durch externe Dritte.",
+        "Umsetzungshinweise": "Beispiel: ISO/IEC 27001 Control A.5.1."
+      },
+      {
+        "ISA Nr.": "1.2.1",
+        "Kapitel": "1",
+        "Titel Kapitel": "Informationssicherheits-Politik und -Organisation",
+        "Prüffrage": "Wie sind die Rollen und Verantwortlichkeiten für Informationssicherheit geregelt?",
+        "Muss-Anforderungen": "Es muss ein Informationssicherheitsbeauftragter benannt sein.",
+        "Soll-Anforderungen": "Regelmäßige Berichterstattung des ISB direkt an die Geschäftsführung.",
+        "Erhöhter Schutzbedarf": "Etablierung eines Information Security Management Committee.",
+        "Sehr hoher Schutzbedarf": "Unabhängige Security Teams für Incident Response.",
+        "Umsetzungshinweise": "Stellenbeschreibungen, Organigramm."
+      },
+      {
+        "ISA Nr.": "2.1.1",
+        "Kapitel": "2",
+        "Titel Kapitel": "Personalwesen (Human Resources)",
+        "Prüffrage": "Wie werden Mitarbeiter vor und während der Beschäftigung auf Sicherheit überprüft?",
+        "Muss-Anforderungen": "Vertraulichkeitsvereinbarungen müssen vor Aufnahme der Tätigkeit unterzeichnet werden.",
+        "Soll-Anforderungen": "Hintergrundüberprüfungen bei maßgeblichen Rollen.",
+        "Erhöhter Schutzbedarf": "Sicherheitsüberprüfung für sensible Bereiche.",
+        "Sehr hoher Schutzbedarf": "Erneute Überprüfung alle 3 Jahre.",
+        "Umsetzungshinweise": "Arbeitsverträge, Standard-NDA-Muster."
+      },
+      {
+        "ISA Nr.": "5.1.1",
+        "Kapitel": "5",
+        "Titel Kapitel": "Zugangskontrolle (Access Control)",
+        "Prüffrage": "Wie wird die Authentifizierung von Benutzern gesteuert?",
+        "Muss-Anforderungen": "Eindeutige Benutzer-IDs für jeden Mitarbeiter.",
+        "Soll-Anforderungen": "Einsatz von Multi-Faktor-Authentifizierung für alle externen Zugänge.",
+        "Erhöhter Schutzbedarf": "MFA obligatorisch für alle internen administrative Zugriffe.",
+        "Sehr hoher Schutzbedarf": "Hardware-Token basierte Authentifizierung.",
+        "Umsetzungshinweise": "Identity Management System, Active Directory Policies."
+      }
+    ],
+    "Prototypenschutz": [
+      {
+        "ISA Nr.": "P.1.1",
+        "Kapitel": "P1",
+        "Titel Kapitel": "Physischer Prototypenschutz",
+        "Prüffrage": "Wie wird der Zugang zu Prototypen-Entwicklungsbereichen gesichert?",
+        "Muss-Anforderungen": "Zutrittskontrolle zu Prototypen-Zonen nur für autorisiertes Personal.",
+        "Soll-Anforderungen": "Vereinzelungsschleusen und Protokollierung aller Zutritte.",
+        "Erhöhter Schutzbedarf": "Sichtgeschützte Fenster und Videoüberwachung.",
+        "Sehr hoher Schutzbedarf": "24/7 Sicherheitsdienst und Alarmaufschaltung.",
+        "Umsetzungshinweise": "Zutrittskontrollsystem, Besucherbuch."
+      }
+    ]
+  }
+}

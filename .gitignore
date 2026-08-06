@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.egg-info/
+*.xlsx
+*.xls
+output_*.json
+!output_vda_404.json
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/

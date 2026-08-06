@@ -1,0 +1,63 @@
+{
+  "sheets": {
+    "Information Security": [
+      {
+        "ISA No.": "1.1.1",
+        "Section": "1",
+        "Section Title": "Information Security Policies and Organization",
+        "Question": "To what extent are information security policies defined?",
+        "Mandatory Requirements": "An information security policy must be approved by executive management and communicated to all employees.",
+        "Recommended Requirements": "The policy should be updated at least annually or upon significant changes.",
+        "High Protection Requirements": "Specific policies for critical assets and operational areas must exist.",
+        "Very High Protection Requirements": "Formal audit proof of compliance with policies by external third parties.",
+        "Implementation Guidance": "Example: ISO/IEC 27001 Control A.5.1."
+      },
+      {
+        "ISA No.": "1.2.1",
+        "Section": "1",
+        "Section Title": "Information Security Policies and Organization",
+        "Question": "How are roles and responsibilities for information security regulated?",
+        "Mandatory Requirements": "An Information Security Officer must be designated.",
+        "Recommended Requirements": "Regular reporting by the ISO directly to executive management.",
+        "High Protection Requirements": "Establishment of an Information Security Management Committee.",
+        "Very High Protection Requirements": "Independent Security Teams for Incident Response.",
+        "Implementation Guidance": "Job descriptions, organizational chart."
+      },
+      {
+        "ISA No.": "2.1.1",
+        "Section": "2",
+        "Section Title": "Human Resources",
+        "Question": "How are employees screened before and during employment?",
+        "Mandatory Requirements": "Non-disclosure agreements must be signed prior to starting employment.",
+        "Recommended Requirements": "Background checks for relevant key roles.",
+        "High Protection Requirements": "Security clearance for sensitive areas.",
+        "Very High Protection Requirements": "Re-check every 3 years.",
+        "Implementation Guidance": "Employment contracts, standard NDA templates."
+      },
+      {
+        "ISA No.": "5.1.1",
+        "Section": "5",
+        "Section Title": "Access Control",
+        "Question": "How is user authentication controlled?",
+        "Mandatory Requirements": "Unique user IDs for every employee.",
+        "Recommended Requirements": "Use of multi-factor authentication for all external access.",
+        "High Protection Requirements": "MFA mandatory for all internal administrative access.",
+        "Very High Protection Requirements": "Hardware-token based authentication.",
+        "Implementation Guidance": "Identity Management System, Active Directory Policies."
+      }
+    ],
+    "Prototype Protection": [
+      {
+        "ISA No.": "P.1.1",
+        "Section": "P1",
+        "Section Title": "Physical Prototype Protection",
+        "Question": "How is access to prototype development areas secured?",
+        "Mandatory Requirements": "Access control to prototype zones only for authorized personnel.",
+        "Recommended Requirements": "Separation turnstiles and logging of all entries.",
+        "High Protection Requirements": "Screened windows and video surveillance.",
+        "Very High Protection Requirements": "24/7 security service and alarm response.",
+        "Implementation Guidance": "Access control system, visitor log."
+      }
+    ]
+  }
+}
